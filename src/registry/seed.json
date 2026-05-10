@@ -1,0 +1,1148 @@
+{
+  "generatedFrom": [
+    "/Users/arenteria/Dev/pod-go-tools/examples/Basket Case.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Burning.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Come As U Were.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Crows.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Doin Time.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Everlong.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Every Breath.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Hand in my Pocke.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Hendrix.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Higher.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Island in the Su.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Just a Girl.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Lonely Boy.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Mary Jane.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/One Reason.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Pop Punk.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/RATM.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Savage Garden.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Sins.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Sum 41.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Watermelon Sugar.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Witch.pgp",
+    "/Users/arenteria/Dev/pod-go-tools/examples/Zeppelin.pgp"
+  ],
+  "presetMeta": {
+    "appversion": 38797312,
+    "deviceVersion": 38797312,
+    "device": 2162695,
+    "buildSha": "v2.01-19-g6e98447"
+  },
+  "models": {
+    "HD2_DistCompulsiveDriveMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Version": false,
+        "Gain": 0.5,
+        "Level": 0.6000000238418579,
+        "Tone": 0.6000000238418579,
+        "LPHP": false
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_EQ_STATIC_ParametricStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "HighQ": 0.7070000171661377,
+        "HighGain": 0,
+        "LowCut": 19.899999618530273,
+        "LowFreq": 110,
+        "LowQ": 0.7070000171661377,
+        "MidFreq": 2000,
+        "MidGain": 0,
+        "MidQ": 0.7070000171661377,
+        "LowGain": 0,
+        "Level": 0,
+        "HighCut": 20100,
+        "HighFreq": 8000
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_PitchSimplePitchMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Cents1": 0,
+        "LevelVoice1": 0.9900000095367432,
+        "Time1": 0,
+        "Interval1": -1,
+        "Level": 0,
+        "Mix": 1
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_ReverbRoomStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "LowCut": 150,
+        "Mix": 0.10000002384185791,
+        "Level": 0,
+        "Decay": 0.0700000524520874,
+        "HighCut": 3700,
+        "Predelay": 0.01100003719329834
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": true
+      }
+    },
+    "HD2_WahFasselStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "FcHigh": 2155,
+        "FcLow": 455,
+        "Pedal": 1,
+        "Level": 0,
+        "Mix": 1
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_4x12BritV30": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.1499999761581421,
+        "LowCut": 19.899999618530273,
+        "Mic": 2,
+        "Angle": 45,
+        "Distance": 1,
+        "Level": 0,
+        "HighCut": 12000
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_VolPanVolStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "Pedal": 1,
+        "VolumeTaper": false
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpBrit2204": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.7000000476837158,
+        "Master": 0.5,
+        "Drive": 0.6499999761581421,
+        "Treble": 0.6000000238418579,
+        "ChVol": 0.5,
+        "Ripple": 0.5,
+        "Bass": 0.4500000476837158,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.7000000476837158,
+        "Presence": 0.5499999523162842,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_FXLoopMono1": {
+      "type": 5,
+      "paramDefaults": {
+        "Return": 0,
+        "Send": 0,
+        "Mix": 1
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": false
+      }
+    },
+    "HD2_CompressorKinkyCompMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Attack": 0.1499999761581421,
+        "Sensitivity": 0.25,
+        "Level": 0.5,
+        "Mix": 0.5,
+        "Release": 0.5
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_EQ_STATIC_Simple3BandStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "LowGain": 0,
+        "HighGain": 0,
+        "MidFreq": 600,
+        "Level": 0.09669697284698486,
+        "MidGain": 0
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_2x12JazzRivet": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.23000001907348633,
+        "LowCut": 19.899999618530273,
+        "Mic": 0,
+        "Angle": 0,
+        "Distance": 1,
+        "Level": 0,
+        "HighCut": 20100
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpJazzRivet120": {
+      "type": 1,
+      "paramDefaults": {
+        "Master": 0.7599999904632568,
+        "Bright": 0,
+        "Drive": 0.3999999761581421,
+        "ChVol": 0.75,
+        "Bass": 0.3999999761581421,
+        "Mid": 0.6000000238418579,
+        "Presence": 0.2999999523162842,
+        "Treble": 0.6000000238418579
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_EQ_STATIC_Graphic10BandStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "8kHz": 0,
+        "2kHz": -1.600000023841858,
+        "62p5Hz": 0,
+        "4kHz": 0,
+        "500Hz": -1,
+        "1kHz": -5,
+        "Level": 2.299999952316284,
+        "31p25Hz": 0,
+        "16kHz": 0,
+        "125Hz": 0,
+        "250Hz": 0
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_ReverbChamberStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "LowCut": 143,
+        "Mix": 0.4500000476837158,
+        "Level": 0,
+        "Decay": 0.5,
+        "HighCut": 4700,
+        "Predelay": 0.08000004291534424
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": false
+      }
+    },
+    "HD2_DistDeezOneModMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Clipping": false,
+        "Drive": 0.8999999761581421,
+        "Level": 0.5,
+        "Tone": 0.6499999761581421
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_2x12SilverBell": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.5499999523162842,
+        "LowCut": 90,
+        "Mic": 11,
+        "Angle": 0,
+        "Distance": 1.25,
+        "Level": 0,
+        "HighCut": 5000
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_WahWeeperStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "FcHigh": 1901,
+        "FcLow": 435,
+        "Pedal": 0,
+        "Level": 0,
+        "Mix": 1
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_Chorus70sChorusStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "SyncSelect1": 6,
+        "SyncSelect2": 9,
+        "TempoSync1": true,
+        "Mix": 0.4500000476837158,
+        "Stereo": false,
+        "Headroom": 12,
+        "VibratoDepth": 0.7999999523162842,
+        "TempoSync2": true,
+        "Level": 1.1920928955078125e-7,
+        "Mode": true,
+        "ChorusIntensity": 0.5699999332427979,
+        "Spread": 0,
+        "VibratoRate": 0.6700000762939453
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_ChorusStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "WaveShape": 3,
+        "SyncSelect1": 6,
+        "Speed": 0.25,
+        "TempoSync1": true,
+        "Mix": 0.5,
+        "Tone": 0.5,
+        "Level": 0,
+        "Spread": 1,
+        "Predelay": 0.25999999046325684,
+        "Depth": 0.5399999618530273
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpEssexA30": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.5,
+        "Master": 0.5899999141693115,
+        "Cut": 0.33000004291534424,
+        "Drive": 0.3999999761581421,
+        "ChVol": 0.6600000858306885,
+        "Ripple": 0.5,
+        "Treble": 0.2999999523162842,
+        "Bass": 0.7999999523162842,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Presence": 0,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_ReverbHallStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "LowCut": 150,
+        "Mix": 0.1799999475479126,
+        "Level": 0,
+        "Decay": 0.19000005722045898,
+        "HighCut": 6000,
+        "Predelay": 0.019999980926513672
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": true
+      }
+    },
+    "HD2_TremoloOpticalTremStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "Spread": 0,
+        "SyncSelect1": 6,
+        "Speed": 0.2999999523162842,
+        "TempoSync1": false,
+        "Level": 0,
+        "Intensity": 0.2999999523162842
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_1x12USDeluxe": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.19000005722045898,
+        "LowCut": 19.899999618530273,
+        "Mic": 0,
+        "Angle": 45,
+        "Distance": 1,
+        "Level": 0,
+        "HighCut": 20100
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpUSDeluxeNrm": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.5,
+        "Master": 0.7300000190734863,
+        "Drive": 0.4500000476837158,
+        "Treble": 0.5499999523162842,
+        "ChVol": 0.8999999761581421,
+        "Ripple": 0.5,
+        "Bass": 0.5,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.5499999523162842,
+        "Presence": 0,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "VIC_ReverbDynRoomStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "BassFreq": 100,
+        "PreDelay": 0.008000016212463379,
+        "Diffusion": 0.5,
+        "LowCut": 100,
+        "Damping": 3720,
+        "MatrFreq": 0.33299994468688965,
+        "Mix": 0.12000000476837158,
+        "BassBoost": 0,
+        "Level": 0,
+        "Decay": 0.7999999523162842,
+        "HighCut": 10000,
+        "ERLevel": 0.7999999523162842
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": false,
+        "@stereo": true
+      }
+    },
+    "HD2_DistHedgehogD9Mono": {
+      "type": 0,
+      "paramDefaults": {
+        "Gain": 0.5999999046325684,
+        "Level": 0.5499999523162842,
+        "Tone": 0.5499999523162842
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_DelayTransistorTapeStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "Feedback": 0.2799999713897705,
+        "SyncSelect1": 8,
+        "Scale": 1,
+        "TempoSync1": true,
+        "WowFlutter": 0.1499999761581421,
+        "Mix": 0.2200000286102295,
+        "Headroom": 0,
+        "Time": 0.06200003623962402,
+        "Level": 0,
+        "Spread": 0
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": true
+      }
+    },
+    "HD2_WahUKWah846Stereo": {
+      "type": 0,
+      "paramDefaults": {
+        "Pedal": 0,
+        "Level": 4,
+        "Mix": 1
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpUSDeluxeVib": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.5299999713897705,
+        "Master": 0.6499999761581421,
+        "Drive": 0.3500000238418579,
+        "Treble": 0.38999998569488525,
+        "ChVol": 0.5999999046325684,
+        "Ripple": 0.5,
+        "Bass": 0.5,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.5199999809265137,
+        "Presence": 0,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_EQ_STATIC_CaliQStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "2200Hz": 0,
+        "6600Hz": 0,
+        "240Hz": 0,
+        "80Hz": 0,
+        "Level": 0,
+        "750Hz": 0
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_ReverbGlitzStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "Predelay": 0.014999985694885254,
+        "Mod Mix": 0.3500000238418579,
+        "LowCut": 250,
+        "Rate": 1.7999999523162842,
+        "SyncSelect1": 6,
+        "TempoSync1": false,
+        "Xover": 866,
+        "Delay": 0.04400002956390381,
+        "Mix": 0.20000004768371582,
+        "Level": 0,
+        "Decay": 0.13999998569488525,
+        "HighCut": 8000,
+        "Depth": 0.3799999952316284
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": false
+      }
+    },
+    "HD2_EQ_STATIC_LowCutHighCutStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "LowCut": 19.899999618530273,
+        "Level": 0,
+        "HighCut": 20100
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_ReverbPlateStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "LowCut": 90,
+        "Mix": 0.1499999761581421,
+        "Level": 0,
+        "Decay": 0.13999998569488525,
+        "HighCut": 4570,
+        "Predelay": 0.10099995136260986
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": true
+      }
+    },
+    "HD2_ChorusTrinityChorusStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "Rate": 0.33000004291534424,
+        "Preset": false,
+        "Left": 0.5,
+        "Right": 0.5499999523162842,
+        "RightBoost": false,
+        "SyncSelect1": 1,
+        "Center": 0.3999999761581421,
+        "Mix": 0.5,
+        "TempoSync1": true,
+        "LeftBoost": false,
+        "Level": 0,
+        "Manual": false,
+        "Mode": true,
+        "CenterBoost": false
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_DistMinotaurMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Gain": 0.2999999523162842,
+        "Level": 0.5499999523162842,
+        "Tone": 0.5499999523162842
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_4x12Greenback20": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.25,
+        "LowCut": 19.899999618530273,
+        "Mic": 7,
+        "Angle": 0,
+        "Distance": 5,
+        "Level": 0,
+        "HighCut": 20100
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpBritJ45Brt": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.7000000476837158,
+        "Master": 0.75,
+        "Drive": 0.5,
+        "Treble": 0.5499999523162842,
+        "ChVol": 0.75,
+        "Ripple": 0.5,
+        "Bass": 0.5,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.6000000238418579,
+        "Presence": 0.5,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_ReverbDoubleTankStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "Rate": 0.04999995231628418,
+        "LowCut": 169,
+        "Mix": 0.2799999713897705,
+        "Modulation": 0.10000002384185791,
+        "Level": 0,
+        "Decay": 0.2200000286102295,
+        "HighCut": 6000,
+        "Predelay": 0.02499997615814209
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": false
+      }
+    },
+    "HD2_DistTeemahMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Treble": 0.4500000476837158,
+        "Bass": 0.5499999523162842,
+        "Gain": 0.5199999809265137,
+        "Clipping": 0,
+        "Level": 0.5
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_PhaserUbiquitousVibeStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "Rate": 0.0700000524520874,
+        "SyncSelect1": 6,
+        "Intensity": 0.440000057220459,
+        "TempoSync1": false,
+        "LampBias": 0.5,
+        "Mix": 0.3999999761581421,
+        "Level": 0,
+        "Mode": false,
+        "Spread": 0.009999990463256836
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_2x12DoubleC12N": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.15999996662139893,
+        "LowCut": 80,
+        "Mic": 5,
+        "Angle": 0,
+        "Distance": 3,
+        "Level": 0,
+        "HighCut": 8000
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpUSDoubleNrm": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.6000000238418579,
+        "Master": 1,
+        "Drive": 0.4500000476837158,
+        "Treble": 0.5699999332427979,
+        "ChVol": 0.8500000238418579,
+        "Ripple": 0.5,
+        "Bass": 0.440000057220459,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.5199999809265137,
+        "Presence": 0.10000002384185791,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_DistDeezOneVintageMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Drive": 0.2999999523162842,
+        "Level": 0.3999999761581421,
+        "Tone": 0.4099999666213989
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_EQGraphic10BandStereo": {
+      "type": 0,
+      "paramDefaults": {
+        "8kHz": 0.07419919967651367,
+        "2kHz": 1.8083992004394531,
+        "62p5Hz": 0.8745992183685303,
+        "4kHz": 2.208599090576172,
+        "500Hz": 0,
+        "1kHz": 0,
+        "Level": 0,
+        "31p25Hz": 1.6082992553710938,
+        "16kHz": 0,
+        "125Hz": 0.8078992366790771,
+        "250Hz": 0
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_4x121960AT75": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.31999993324279785,
+        "LowCut": 19.899999618530273,
+        "Mic": 0,
+        "Angle": 45,
+        "Distance": 1,
+        "Level": 0,
+        "HighCut": 20100
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpBrit2203": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.5,
+        "Master": 0.5,
+        "Drive": 0.5,
+        "Treble": 0.5499999523162842,
+        "ChVol": 0.3999999761581421,
+        "Ripple": 0.5,
+        "Bass": 0.5,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.6979999542236328,
+        "InputType": true,
+        "Presence": 0.5,
+        "Sag": 0.4700000286102295
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_MM4AnalogFlanger": {
+      "type": 0,
+      "paramDefaults": {
+        "Feedback": 0.3500000238418579,
+        "Speed": 0.2999999523162842,
+        "SyncSelect1": 6,
+        "TempoSync1": false,
+        "Mix": 0.25,
+        "Level": 0,
+        "Manual": 0.5099999904632568,
+        "Depth": 0.20000004768371582
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CabMicIr_4x12Mandarin": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.23000001907348633,
+        "LowCut": 19.899999618530273,
+        "Mic": 6,
+        "Angle": 0,
+        "Distance": 3.5,
+        "Level": 0,
+        "HighCut": 20100
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpMandarin80": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.7000000476837158,
+        "Master": 0.6000000238418579,
+        "Drive": 0.5,
+        "Treble": 0.6000000238418579,
+        "ChVol": 0.6000000238418579,
+        "FAC": 2,
+        "Ripple": 0.5,
+        "Bass": 0.5,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.6000000238418579,
+        "Presence": 0.5499999523162842,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_DistTriangleFuzzMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Sustain": 0.8299999237060547,
+        "Level": 0.75,
+        "Tone": 0.559999942779541
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_ReverbSpringStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "LowCut": 93,
+        "Mix": 0.2999999523162842,
+        "Level": 0,
+        "Decay": 0.1499999761581421,
+        "HighCut": 8000,
+        "Predelay": 0.019999980926513672
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": false
+      }
+    },
+    "HD2_PitchPitchWhamMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Heel": 0,
+        "Pedal": 0,
+        "Level": 0,
+        "Mix": 1,
+        "Toe": -24
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_WahTeardrop310Stereo": {
+      "type": 0,
+      "paramDefaults": {
+        "Pedal": 1,
+        "Level": 0,
+        "Mix": 1
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": true
+      }
+    },
+    "HD2_CabMicIr_2x12BlueBell": {
+      "type": 0,
+      "paramDefaults": {
+        "Position": 0.5499999523162842,
+        "LowCut": 90,
+        "Mic": 0,
+        "Angle": 0,
+        "Distance": 1,
+        "Level": 0,
+        "HighCut": 15000
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpA30FawnNrm": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.6499999761581421,
+        "Master": 1,
+        "Cut": 0,
+        "Drive": 0.6000000238418579,
+        "ChVol": 0.6000000238418579,
+        "Ripple": 0.5,
+        "Treble": 0.5999999046325684,
+        "Bass": 0.5,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Presence": 0.5,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_AmpBritJ45Nrm": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.6600000858306885,
+        "Master": 0.7999999523162842,
+        "Drive": 0.5499999523162842,
+        "Treble": 0.7000000476837158,
+        "ChVol": 0.5,
+        "Ripple": 0.5,
+        "Bass": 0.4500000476837158,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.5999999046325684,
+        "Presence": 0.5,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_DM4TubeDrive": {
+      "type": 0,
+      "paramDefaults": {
+        "Output": 0.5899999141693115,
+        "Bass": 0.46000003814697266,
+        "Treble": 0.5999999046325684,
+        "Drive": 0.2999999523162842,
+        "Mid": 0.3999999761581421
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_Cab4x12Greenback25": {
+      "type": 2,
+      "paramDefaults": {
+        "Level": 0,
+        "LowCut": 37,
+        "Distance": 2,
+        "EarlyReflections": 0.059999942779541016,
+        "HighCut": 16600
+      },
+      "metaDefaults": {
+        "@type": 2,
+        "@no_snapshot_bypass": false,
+        "@mic": 11
+      }
+    },
+    "HD2_AmpLine62204Mod": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.5,
+        "Master": 0.23000001907348633,
+        "Drive": 0.7400000095367432,
+        "Sag": 0.5,
+        "ChVol": 0.5,
+        "Treble": 0.5999999046325684,
+        "PreMidFc": 720,
+        "Bass": 0.2999999523162842,
+        "BiasX": 0.5,
+        "Mid": 0.5699999332427979,
+        "Presence": 0.9300000667572021,
+        "PreMid": 4
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_ReverbGanymedeStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "Mix": 0.3500000238418579,
+        "Modulation": 0.7000000476837158,
+        "Tone": 0.7200000286102295,
+        "Level": 0,
+        "Decay": 0.4500000476837158,
+        "Predelay": 0.009999990463256836
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": false
+      }
+    },
+    "HD2_CompressorLAStudioCompMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Gain": 0.3500000238418579,
+        "PeakReduction": 0.5,
+        "Emphasis": 0.04999995231628418,
+        "Level": 0,
+        "Mix": 1,
+        "Type": false
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_CompressorDeluxeCompMono": {
+      "type": 0,
+      "paramDefaults": {
+        "Threshold": -25,
+        "Release": 0.09200000762939453,
+        "Knee": 3,
+        "Mix": 0.7999999523162842,
+        "Attack": 0.014999985694885254,
+        "Ratio": 3,
+        "Level": 4
+      },
+      "metaDefaults": {
+        "@type": 0,
+        "@no_snapshot_bypass": false
+      }
+    },
+    "HD2_AmpUSDoubleVib": {
+      "type": 1,
+      "paramDefaults": {
+        "Bias": 0.6000000238418579,
+        "Master": 0.75,
+        "Drive": 0.3999999761581421,
+        "Treble": 0.6499999761581421,
+        "ChVol": 0.7400000095367432,
+        "Ripple": 0.33000004291534424,
+        "Bass": 0.4500000476837158,
+        "BiasX": 0.5,
+        "Hum": 0.5,
+        "Mid": 0.5,
+        "Presence": 0.25,
+        "Sag": 0.5
+      },
+      "metaDefaults": {
+        "@type": 1,
+        "@no_snapshot_bypass": false,
+        "@bypassvolume": 1
+      }
+    },
+    "HD2_ReverbPlateauxStereo": {
+      "type": 5,
+      "paramDefaults": {
+        "Predelay": 0.039999961853027344,
+        "Cents1": -0.800000011920929,
+        "Pitch1": 0,
+        "Mix": 0.33000004291534424,
+        "Modulation": 0.5,
+        "PitchMix": 0.3500000238418579,
+        "Tone": 0.5,
+        "Level": 0,
+        "Decay": 0.3500000238418579,
+        "Cents2": 0.3999999761581421,
+        "Pitch2": 12
+      },
+      "metaDefaults": {
+        "@type": 5,
+        "@no_snapshot_bypass": false,
+        "@trails": true
+      }
+    }
+  }
+}

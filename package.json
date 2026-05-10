@@ -1,0 +1,25 @@
+{
+  "name": "pod-go-tools",
+  "version": "0.1.0",
+  "description": "Convert markdown patch docs into Line 6 POD Go .pgp preset files.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "pod-go": "src/cli.ts"
+  },
+  "scripts": {
+    "pod-go": "tsx src/cli.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
