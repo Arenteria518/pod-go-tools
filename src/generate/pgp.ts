@@ -15,12 +15,14 @@ export interface GenerateResult {
   warnings: GenerateWarning[];
 }
 
-const FX_LOOP_BLOCK_INDEX = 6;
-const AMP_BLOCK_INDEX = 4;
-const CAB_BLOCK_INDEX = 5;
+const VOL_BLOCK_INDEX = 0;
+const WAH_BLOCK_INDEX = 1;
+const FX_LOOP_BLOCK_INDEX = 4;
+const AMP_BLOCK_INDEX = 5;
+const CAB_BLOCK_INDEX = 6;
 const PRE_LOOP_SLOTS = [2, 3];
-const POST_LOOP_SLOTS = [7, 8];
-const FILLER_SLOTS = [0, 1, 9];
+const POST_LOOP_SLOTS = [7, 8, 9];
+const FILLER_SLOTS: number[] = [];
 
 function isAmpHeader(b: PatchBlock): boolean {
   if (b.rawHeader.toLowerCase().startsWith("amp")) return true;
@@ -218,6 +220,36 @@ export function generate(patch: PatchSpec): GenerateResult {
 
   const aliasToIndex = new Map<string, number>();
   const populatedIndexes = new Set<number>();
+
+  const volEntry = findBlock("Volume");
+  if (volEntry) {
+    dsp0[`block${VOL_BLOCK_INDEX}`] = {
+      "@enabled": true,
+      "@position": VOL_BLOCK_INDEX,
+      "@model": volEntry.modelId,
+      "@type": volEntry.type,
+      ...volEntry.metaDefaults,
+      ...volEntry.paramDefaults,
+    };
+    populatedIndexes.add(VOL_BLOCK_INDEX);
+    aliasToIndex.set("volume", VOL_BLOCK_INDEX);
+    aliasToIndex.set("vol", VOL_BLOCK_INDEX);
+  }
+
+  const wahEntry = findBlock("Fassel");
+  if (wahEntry) {
+    dsp0[`block${WAH_BLOCK_INDEX}`] = {
+      "@enabled": false,
+      "@position": WAH_BLOCK_INDEX,
+      "@model": wahEntry.modelId,
+      "@type": wahEntry.type,
+      ...wahEntry.metaDefaults,
+      ...wahEntry.paramDefaults,
+    };
+    populatedIndexes.add(WAH_BLOCK_INDEX);
+    aliasToIndex.set("wah", WAH_BLOCK_INDEX);
+    aliasToIndex.set("fassel", WAH_BLOCK_INDEX);
+  }
 
   const fxLoopEntry = findBlock("FX Loop");
   if (fxLoopEntry) {

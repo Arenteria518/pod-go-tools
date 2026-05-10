@@ -208,7 +208,8 @@ function inferScaling(paramName: string, defaultValue: number | string | boolean
     return { markdownName: prettyParam(n), scaling: { kind: "ms" } };
   }
   if (lower === "decay" && /reverb/i.test(modelId)) {
-    return { markdownName: "Decay", scaling: { kind: "seconds" } };
+    // POD Go stores reverb Decay as a 0-1 normalized knob value (not raw seconds).
+    return { markdownName: "Decay", scaling: { kind: "zeroToTen" } };
   }
   if (lower === "attack" || lower === "release") {
     return { markdownName: prettyParam(n), scaling: { kind: "ms" } };

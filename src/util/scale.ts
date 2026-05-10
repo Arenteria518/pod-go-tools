@@ -29,6 +29,11 @@ export function scale(rawValue: string | number | boolean, scaling: ScalingKind)
   switch (scaling.kind) {
     case "zeroToTen": {
       const max = scaling.max ?? 10;
+      // If the user wrote a percent (e.g. "25%"), respect it rather than dividing by 10.
+      if (typeof rawValue === "string" && rawValue.includes("%")) {
+        const n = takeNumber(parseRangeLow(rawValue.replace("%", "")));
+        return Math.round((n / 100) * 1_000_000) / 1_000_000;
+      }
       const n = typeof rawValue === "number" ? rawValue : takeNumber(parseRangeLow(String(rawValue)));
       return Math.round((n / max) * 1_000_000) / 1_000_000;
     }
@@ -39,16 +44,26 @@ export function scale(rawValue: string | number | boolean, scaling: ScalingKind)
       return Math.round((n / denom) * 1_000_000) / 1_000_000;
     }
     case "hz": {
-      const s = String(rawValue).replace(/\s*Hz\s*$/i, "");
+      const raw = String(rawValue);
+      if (/k\s*Hz\s*$/i.test(raw)) {
+        const s = raw.replace(/\s*k\s*Hz\s*$/i, "");
+        return takeNumber(parseRangeLow(s)) * 1000;
+      }
+      const s = raw.replace(/\s*Hz\s*$/i, "");
       return takeNumber(parseRangeLow(s));
     }
     case "khz": {
-      const s = String(rawValue).replace(/\s*kHz\s*$/i, "");
-      return takeNumber(parseRangeLow(s)) * 1000;
+      const raw = String(rawValue);
+      if (/k\s*Hz\s*$/i.test(raw)) {
+        const s = raw.replace(/\s*k\s*Hz\s*$/i, "");
+        return takeNumber(parseRangeLow(s)) * 1000;
+      }
+      const s = raw.replace(/\s*Hz\s*$/i, "");
+      return takeNumber(parseRangeLow(s));
     }
     case "ms": {
       const s = String(rawValue).replace(/\s*ms\s*$/i, "");
-      return takeNumber(parseRangeLow(s));
+      return takeNumber(parseRangeLow(s)) / 1000;
     }
     case "msToSeconds": {
       const str = String(rawValue);
