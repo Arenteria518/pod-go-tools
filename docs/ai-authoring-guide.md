@@ -310,9 +310,9 @@ write `default` for the value) rather than guessing the name.
 
 ---
 
-## Anthony's universal architecture (when applicable)
+## Universal architecture (4CM rigs)
 
-If you're writing patches for the rig that uses an Orange amp via 4 Cable
+If you're writing patches for a rig that uses an external tube amp via 4 Cable
 Method, follow this snapshot convention so muscle memory stays consistent:
 
 - **SS1 (Pod Go modeling)** — Amp ON, Cab OFF (real cab handles it),

@@ -43,30 +43,21 @@ describe("generate", () => {
     }
   });
 
-  it("includes the FX Loop block at the right index", () => {
+  it("includes the FX Loop block at index 4", () => {
     const dsp0 = preset.data.tone.dsp0 as Record<string, unknown>;
-    const block = dsp0["block6"] as { "@model"?: string };
+    const block = dsp0["block4"] as { "@model"?: string };
     expect(block?.["@model"]).toBe("HD2_FXLoopMono1");
   });
 
-  it("includes the Greenback cab at index 5, disabled", () => {
+  it("includes the Greenback cab at index 6, disabled", () => {
     const dsp0 = preset.data.tone.dsp0 as Record<string, unknown>;
-    const cab = dsp0["block5"] as { "@model"?: string; "@enabled"?: boolean };
+    const cab = dsp0["block6"] as { "@model"?: string; "@enabled"?: boolean };
     expect(cab?.["@model"]).toBe("HD2_Cab4x12Greenback25");
     expect(cab?.["@enabled"]).toBe(false);
   });
 
-  it("scales cab Low Cut from 80Hz to 80", () => {
-    const dsp0 = preset.data.tone.dsp0 as Record<string, unknown>;
-    const cab = dsp0["block5"] as { LowCut?: number };
-    expect(cab?.LowCut).toBe(80);
-  });
-
-  it("scales cab High Cut from 8kHz to 8000", () => {
-    const dsp0 = preset.data.tone.dsp0 as Record<string, unknown>;
-    const cab = dsp0["block5"] as { HighCut?: number };
-    expect(cab?.HighCut).toBe(8000);
-  });
+  // Note: scaling unit tests for Hz/kHz/ms/percent live in scale.test.ts.
+  // This file covers end-to-end block assignment + snapshot wiring.
 
   it("emits a warning summary about unknown blocks", () => {
     const summaries = warnings.filter((w) => w.message.includes("blocks resolved"));
@@ -75,7 +66,17 @@ describe("generate", () => {
 
   it("snapshot 0 has FX Loop ON and amp slot OFF when no amp recognized", () => {
     const s0 = preset.data.tone.snapshot0 as { blocks: { dsp0: Record<string, boolean> } };
-    expect(s0.blocks.dsp0["block6"]).toBe(true);
-    expect(s0.blocks.dsp0["block4"]).toBe(false);
+    expect(s0.blocks.dsp0["block4"]).toBe(true);
+    expect(s0.blocks.dsp0["block5"]).toBe(false);
+  });
+
+  it("auto-populates Volume pedal at block0 and Wah at block1", () => {
+    const dsp0 = preset.data.tone.dsp0 as Record<string, unknown>;
+    const vol = dsp0["block0"] as { "@model"?: string; "@enabled"?: boolean };
+    const wah = dsp0["block1"] as { "@model"?: string; "@enabled"?: boolean };
+    expect(vol?.["@model"]).toBe("HD2_VolPanVolStereo");
+    expect(vol?.["@enabled"]).toBe(true);
+    expect(wah?.["@model"]).toBe("HD2_WahFasselStereo");
+    expect(wah?.["@enabled"]).toBe(false);
   });
 });

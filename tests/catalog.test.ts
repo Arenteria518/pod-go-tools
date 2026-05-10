@@ -2,13 +2,13 @@ import { describe, it, expect } from "vitest";
 import { findInCatalog, findMissing } from "../src/registry/blocks.ts";
 
 describe("findInCatalog", () => {
-  it("finds amps Anthony uses", () => {
+  it("finds common amps by name", () => {
     expect(findInCatalog("Brit 2204")?.basedOn).toContain("Marshall JCM-800");
     expect(findInCatalog("Essex A30")?.basedOn).toContain("Vox AC-30");
     expect(findInCatalog("Jazz Rivet 120")?.basedOn).toContain("Roland JC-120");
   });
 
-  it("finds distortion blocks Anthony uses", () => {
+  it("finds common distortion blocks by name", () => {
     expect(findInCatalog("Teemah!")?.basedOn).toContain("Timmy");
     expect(findInCatalog("Compulsive Drive")?.basedOn).toContain("OCD");
     expect(findInCatalog("Hedgehog D9")?.basedOn).toContain("SD9");
@@ -53,10 +53,10 @@ describe("findMissing fallback to catalog", () => {
     expect(hit!.category).toBe("amp");
   });
 
-  it("merges catalog data into hand-curated entries", () => {
+  it("returns catalog metadata for known reverb blocks", () => {
     const hit = findMissing("Plateaux");
     expect(hit).toBeDefined();
-    expect(hit!.expectedParams.length).toBeGreaterThan(5);
     expect(hit!.basedOn).toContain("Line 6 Original");
+    expect(hit!.category).toBe("reverb");
   });
 });

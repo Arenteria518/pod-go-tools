@@ -4,6 +4,25 @@
   "description": "Convert markdown patch docs into Line 6 POD Go .pgp preset files.",
   "type": "module",
   "private": true,
+  "license": "MIT",
+  "author": "Anthony Renteria",
+  "homepage": "https://github.com/USERNAME/pod-go-tools#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/USERNAME/pod-go-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/USERNAME/pod-go-tools/issues"
+  },
+  "keywords": [
+    "line6",
+    "pod-go",
+    "guitar",
+    "preset",
+    "markdown",
+    "dsl",
+    "claude-code"
+  ],
   "bin": {
     "pod-go": "src/cli.ts"
   },
